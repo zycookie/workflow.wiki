@@ -17,6 +17,7 @@ review a small part of your favorite novel or movie, the grateful part of medita
 a small walk, dance practice: stand on one leg to keep balance.
 
 ## How to improve psychological safety?
+Be brave to discuss your own situation.
 have a regular meeting to discuss everyone's challenge
 
 
