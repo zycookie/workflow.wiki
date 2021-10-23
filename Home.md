@@ -14,7 +14,7 @@ Be mindful of your state. Since we highly prioritize our safety, it is easy for 
 review a small part of your favorite novel or movie, the grateful part of meditation
 
 ### physical recovery:
-a small walk, dance practice: stand on one leg to keep balance.
+a small massage for hands, a small walk, dance practice: stand on one leg to keep balance.
 
 ## How to improve psychological safety?
 Be brave to discuss your own situation.
