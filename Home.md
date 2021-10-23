@@ -21,4 +21,10 @@ Be brave to discuss your own situation.
 have a regular meeting to discuss everyone's challenge
 
 
+### Sat. 23th Oct. Today is a wonderful day.  
+I woke up at 8:00 am and bought a gift online for my mum. Learned some English. Went to the dance course and bought some healthy delicious food(now I can do some preparation for future convenience). Bought a gift for my friend L. Had a fruit Fika with some friends in the office and worked for 3 hours with focus. Had dinner with H, D, and her friends. (why is that a beautiful algorithm? try to explain it again?)
+now, I want to continue my work for one more hour.
+All I need to do is to break up the task and kill them one by one. I might even be able to think about it in my dream...
+Yes, This is going to be a perfect day
+
  
