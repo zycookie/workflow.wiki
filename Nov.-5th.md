@@ -2,9 +2,15 @@
 
 **drink some water**
 
-10:30-11:30: compare the wavefunctions in one plot. write the email.
+10:30-11:30: 
+write the wavefunction plot in p and q basis.
 
 **you can do the balance break this time**
 
+1:30-2:30
+write the wavefunction plot in p and q basis.
 
 
+
+2:30-3:30: 
+compare the wavefunctions in one plot(one is scalling with a factor of sqrt(2)). 
