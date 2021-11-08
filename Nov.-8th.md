@@ -8,9 +8,9 @@
 
 
 13:15-13:30: balance practice
-**left leg: 43s**
-**right leg: 53s**
-**以青年之力，举时代重任**
+* **left leg: 43s**
+* **right leg: 53s**
+* **以青年之力，举时代重任**
 
 
 
