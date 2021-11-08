@@ -7,4 +7,9 @@
 **remember your life goal, don't get bothered easily by those small things... Your energy is limited. use it on things that deserve it.**
 
 
+13:15-13:30: balance practice
+**left leg: 43s**
+**right leg: 53s**
+
+
 
