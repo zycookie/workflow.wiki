@@ -9,11 +9,11 @@ Flora said I can definitely transfer this workflow into my work since I feel so 
 
 There are two main features I am considering using in my work.
  
-Flora said I must be at present when I was dancing. Yes. that might due to ...
+Flora said I must be at present when I was dancing. Yes. that might be due to ...
 
 The second thing is the effective core practice. 
 
 
-Something about the motivation. Why do I fascilate contemporary dance course so much? 
-I think this picture show exactly what i feel when I am dancing.
-When the music turns on, my move is an personal emotion wave. It is trying to express and explore my love, my sadness, my struggle and my courage with a bit of control of the body. Just because of this little control, it allows me to not only feel but also observe the deep emotion that everyone has from time to time. In that way, I have a connection to the whole word.
+Something about the motivation. Why do I fascinate contemporary dance courses so much? 
+I think this picture shows exactly what I feel when I am dancing.
+When the music turns on, my move is a personal emotional wave. It is trying to express and explore my love, my sadness, my struggle and my courage with a bit of control of the body. Just because of this little control, it allows me to not only feel but also observe the deep emotion that everyone has from time to time. In that way, I have a connection to the whole world.
