@@ -1,6 +1,6 @@
 Last night, when I was waiting for the bus, the snow is so heavy and beautiful. Looks exactly like my love for this world, coming to this world with vigor and determination without the fear of letting down. I can't remember when did I have such a peaceful mind last time. 
 
-Taking two-hour dance courses became a daily routine three months ago. I am still surprised that I have such a huge enjoyment, improvement, and confidence in dancing. Flora said I can definitely transfer this workflow into my work since I feel so clearly when I was dancing.
+Taking two-hour dance courses have become a daily routine three months ago. I am still surprised that I have such a huge enjoyment, improvement, and confidence in dancing. Flora said I can definitely transfer this workflow into my work since I feel so clearly when I was dancing.
 Then I realized that a lot of methods in this workflow course can actually be found when I am dancing.
 
 
